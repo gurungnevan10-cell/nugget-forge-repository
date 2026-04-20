@@ -1,2 +1,2 @@
 # nugget-forge-repository
-repository for nugget forge webcomics
+a repository for nugget forge webcomics (webcomic site)
